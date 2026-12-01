@@ -1,0 +1,85 @@
+﻿END-USER LICENSE AGREEMENT (EULA)
+PyDesk Studio
+
+Copyright © 2026 Aristides Bouras. All rights reserved.
+
+This License is an agreement between you (the «User») and Aristides Bouras
+(the «Licensor») for the software PyDesk Studio, together with its
+installation files, updates and documentation (the «Software»). By installing,
+copying or using the Software you accept these terms. If you do not accept
+them, do not install and do not use the Software.
+
+1. GRANT OF LICENSE
+   The Licensor grants you a non-exclusive, non-transferable and revocable
+   license to install and use the Software on computers that you own or
+   manage (including school computer labs), in accordance with the terms under
+   which you obtained it (e.g. number of licenses, if obtained for a fee). The
+   Software is licensed to you, not sold.
+
+2. RESTRICTIONS
+   Unless expressly permitted by the Licensor in writing or by a mandatory
+   provision of law, you may not:
+   a) copy the Software, beyond what is required for its installation and use
+      and one backup copy;
+   b) distribute, publish, sell, rent, lend or sublicense the Software or its
+      installation files to third parties;
+   c) modify, translate or create derivative works of the Software;
+   d) decompress, decompile, reverse engineer or extract the source code of
+      the Software (including the app.asar file);
+   e) remove or alter copyright notices, trademarks or advertisements of the
+      Software;
+   f) circumvent licensing or activation mechanisms.
+
+3. INTELLECTUAL PROPERTY
+   The Software, its code, its name, its icons and its design are the
+   intellectual property of the Licensor and are protected by Greek and
+   international law (in particular Greek Law 2121/1993). All rights not
+   expressly granted by this License remain with the Licensor.
+
+4. THIRD-PARTY SOFTWARE
+   The Software contains third-party components (such as Electron, Monaco
+   Editor and Material Icon Theme), which are governed by their own licenses.
+   The texts of these licenses are in the installation folder
+   (LICENSE.electron.txt, LICENSES.chromium.html) and in the subfolder
+   resources/licenses. This License does not restrict rights that those
+   licenses give you for the corresponding components. Python is not included
+   in the Software.
+
+5. UPDATES, ADVERTISEMENTS AND ADDITIONAL FEATURES
+   The Software may communicate with the Licensor's server in order to check
+   for and install updates. The Licensor may, at its discretion, include
+   advertisements or third-party content in the Software, offer features or
+   versions for a fee, and modify or discontinue any feature. Updates are
+   governed by this License or by the license that accompanies them.
+
+6. DISCLAIMER OF WARRANTIES
+   To the maximum extent permitted by law, the Software is provided «AS IS»,
+   without any express or implied warranty, including the warranties of
+   merchantability, fitness for a particular purpose and non-infringement.
+   The Licensor does not warrant that the Software will operate without
+   interruptions or errors.
+
+7. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the Licensor is not liable for any
+   direct, indirect, incidental or consequential damage (such as loss of data
+   or work) arising from the use of or inability to use the Software. In any
+   case, the total liability of the Licensor does not exceed the amount you
+   paid for the Software. This limitation does not apply to wilful misconduct
+   or gross negligence, nor where the law does not allow the exclusion of
+   liability.
+
+8. TERMINATION
+   This License remains in force until terminated. It terminates
+   automatically, without notice, if you breach any of its terms. Upon
+   termination you must stop using the Software and delete all copies of it.
+   Sections 3, 6, 7 and 9 survive termination.
+
+9. GOVERNING LAW
+   This License is governed by Greek law. The courts of the Licensor's place
+   of residence have jurisdiction over any dispute, subject to the mandatory
+   provisions for the protection of consumers.
+
+10. CONTACT
+    For licenses beyond the above terms (e.g. redistribution, large-scale use
+    in schools) contact the Licensor through
+    https://github.com/aristides-bouras/PyDesk-Studio
