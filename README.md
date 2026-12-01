@@ -10,6 +10,12 @@ available in English and Greek (**View → Language**).
 **[⬇ Download the latest version](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest)** ·
 [Installation](#installation) · [License](#license)
 
+![The forms designer](images/designer.png)
+
+| Debugging step by step | A forms app running |
+|---|---|
+| ![Debugging](images/debugging.png) | ![Snake game](images/game.png) |
+
 ## Forms apps
 
 **New ▾ → Forms app** creates a project: a folder with the startup form and a `main.py` that starts it.
