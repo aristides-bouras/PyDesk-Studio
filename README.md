@@ -183,7 +183,14 @@ it by clicking the Python indicator at the bottom right; the same click changes 
   ```
 - `pydesk-studio-linux-x64.tar.gz`: without installation; extract and run `./pydesk-studio.sh`.
 
-On Linux, Tkinter may need to be installed separately: `sudo apt install python3-tk`.
+On Linux:
+- Tkinter may need to be installed separately: `sudo apt install python3-tk`.
+- **Export executable** needs the `binutils` package: `sudo apt install binutils`. It makes a Linux executable (with
+  no extension), which runs only on Linux. It has no icon and no version details, since Linux executables do not
+  carry them. To make a Windows `.exe`, export on Windows.
+- On recent distributions (Ubuntu 23.04+, Debian 12+, Linux Mint 22+), the system's Python is protected and `pip`
+  refuses to install into it. The Package manager and Export executable then install packages (and PyInstaller) for
+  your user only, in `~/.local`. The system's packages are left untouched.
 
 The file names have no version number, so the download links always give the latest one, e.g.
 `https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/PyDesk-Studio-setup.exe`.
