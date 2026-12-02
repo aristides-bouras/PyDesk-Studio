@@ -8,13 +8,13 @@ It is made for learning: for beginners working on their own, for students, and f
 available in English and Greek (**View → Language**).
 
 **[⬇ Download the latest version](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest)** ·
-[Installation](#installation) · [License](#license)
+[Installation](#installation) · [License](#license) · [Privacy](PRIVACY.md)
 
-![The forms designer](images/designer.png)
+![The forms designer: the Snake game example in Design view, with the Toolbox and the Properties of a button](images/designer.png)
 
 | Debugging step by step | A forms app running |
 |---|---|
-| ![Debugging](images/debugging.png) | ![Snake game](images/game.png) |
+| ![Debugging bubble sort: the list is drawn as boxes, with an arrow for the index j](images/debugging.png) | ![The Snake game example running](images/game.png) |
 
 ## Forms apps
 
@@ -223,3 +223,8 @@ It uses the open-source projects [Monaco Editor](https://github.com/microsoft/mo
 [Electron](https://www.electronjs.org/) and, for the icons of the Files column, a selection from
 [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme), all under the MIT license,
 which keep their own licences.
+
+## Privacy
+
+PyDesk Studio collects no personal information: no analytics, no tracking, no advertising. Your programs and files
+stay on your computer. Details, including what the Classroom shares on the local network: [PRIVACY.md](PRIVACY.md).
