@@ -7,15 +7,15 @@ write what it does, and press <kbd>F5</kbd>: the way Visual Studio works, but fo
 It is made for learning: for beginners working on their own, for students, and for the teachers who teach them. It is
 available in English and Greek (**View → Language**).
 
-**[⬇ Download the latest version from Microsoft Store](https://apps.microsoft.com/detail/9nv4311jjxpb)**
+**[⬇ Download the latest Windows version from Microsoft Store](https://apps.microsoft.com/detail/9nv4311jjxpb)**
 
-**[⬇ Download the latest version from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-setup.exe)** 
+**[⬇ Download the latest Windows setup from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-setup.exe)** 
 
-**[⬇ Download the latest version from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-portable.exe)** 
+**[⬇ Download the latest Windows Portable from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-portable.exe)** 
 
-**[⬇ Download the latest version from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio_amd64.deb)** 
+**[⬇ Download the latest amd64.deb from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio_amd64.deb)** 
 
-**[⬇ Download the latest version from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-linux-x64.tar.gz)** 
+**[⬇ Download the latest linux-x64.tar.gz from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-linux-x64.tar.gz)** 
 
 [Installation](#installation) · [License](#license) · [Privacy](PRIVACY.md)
 
