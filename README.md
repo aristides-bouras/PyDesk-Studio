@@ -7,7 +7,8 @@ write what it does, and press <kbd>F5</kbd>: the way Visual Studio works, but fo
 It is made for learning: for beginners working on their own, for students, and for the teachers who teach them. It is
 available in English and Greek (**View → Language**).
 
-**[⬇ Download the latest version](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest)** ·
+**[⬇ Download the latest version from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest)** · **[⬇ Download the latest version from Microsoft Store](https://apps.microsoft.com/detail/9nv4311jjxpb)**
+
 [Installation](#installation) · [License](#license) · [Privacy](PRIVACY.md)
 
 ![The forms designer: the Snake game example in Design view, with the Toolbox and the Properties of a button](images/designer.png)
