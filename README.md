@@ -7,15 +7,18 @@ write what it does, and press <kbd>F5</kbd>: the way Visual Studio works, but fo
 It is made for learning: for beginners working on their own, for students, and for the teachers who teach them. It is
 available in English and Greek (**View → Language**).
 
-**[⬇ Download the latest Windows version from Microsoft Store](https://apps.microsoft.com/detail/9nv4311jjxpb)**
+### ⬇ Download the latest version
 
-**[⬇ Download the latest Windows setup from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-setup.exe)** 
+**Windows 10 / 11**
+- **[Microsoft Store](https://apps.microsoft.com/detail/9nv4311jjxpb)**: recommended, it installs and updates itself
+- [Setup](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/PyDesk-Studio-setup.exe): for all
+  the users of the computer
+- [Portable](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/PyDesk-Studio-portable.exe): a
+  single file, without installation (e.g. from a USB stick)
 
-**[⬇ Download the latest Windows Portable from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-portable.exe)** 
-
-**[⬇ Download the latest amd64.deb from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio_amd64.deb)** 
-
-**[⬇ Download the latest linux-x64.tar.gz from github](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-linux-x64.tar.gz)** 
+**Linux 64-bit**
+- [Ubuntu, Linux Mint, Debian (.deb)](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio_amd64.deb)
+- [Without installation (.tar.gz)](https://github.com/aristides-bouras/PyDesk-Studio/releases/latest/download/pydesk-studio-linux-x64.tar.gz)
 
 [Installation](#installation) · [License](#license) · [Privacy](PRIVACY.md)
 
@@ -52,9 +55,10 @@ available in English and Greek (**View → Language**).
 - **Projects.** Add more forms and modules (**Add ▾**). The project's `main.py` opens as **Project properties**, where
   you choose the startup form, the icon, the application's name, version and author, and its look (ttk theme, High
   DPI). <kbd>F5</kbd> runs the project from any of its tabs.
-- **Examples** (**File → Examples**, or the welcome page): eight complete games built with forms, with their code:
+- **Examples** (**File → Examples**, or the welcome page): nine complete games built with forms, with their code:
   - Snake;
   - Brick Breaker;
+  - Falling Blocks;
   - Hangman;
   - Tic-tac-toe;
   - Memory;
@@ -100,6 +104,9 @@ available in English and Greek (**View → Language**).
   from the keyboard. The **generator** makes numbers, names, full names, cities, countries, capitals, lakes, rivers,
   mountains, products and more (in order, without repeats, in capitals), and **records** of up to three columns for
   parallel lists (name, city, grade, …).
+- **Memory visualizer** (Run → Memory visualizer): while debugging, the variables and every function call (frames),
+  with arrows to the lists, dictionaries and other objects they point to. You see when two variables are the same
+  list, and every call of a recursive function with its own values.
 - **Trace table**, as you would make it in your notebook, with export to Excel and PDF; a **flowchart** of the
   program that changes as you type.
 
@@ -188,6 +195,7 @@ places: on Windows the installer of python.org (`%LOCALAPPDATA%\Programs\Python\
 it by clicking the Python indicator at the bottom right; the same click changes the Python in use.
 
 **Windows 10 / 11**:
+- [Microsoft Store](https://apps.microsoft.com/detail/9nv4311jjxpb): installed and updated by the Store;
 - `PyDesk-Studio-setup.exe`: for all users, with a shortcut and opening of `.py` files;
 - `PyDesk-Studio-portable.exe`: a single file, without installation (e.g. from a USB stick).
 
