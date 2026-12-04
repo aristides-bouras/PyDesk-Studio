@@ -28,6 +28,10 @@ available in English and Greek (**View → Language**).
 |---|---|
 | ![Debugging bubble sort: the list is drawn as boxes, with an arrow for the index j](images/debugging.png) | ![The Snake game example running](images/game.png) |
 
+| Flowchart of a program | Memory visualizer |
+|---|---|
+| ![The flowchart of a program with a while loop and if statements, drawn from its code](images/flowchart.png) | ![The Memory visualizer during a recursive binary search: three calls, each with its own low, mid and high on the same list](images/visualizer.png) |
+
 ## Forms apps
 
 **New ▾ → Forms app** creates a project: a folder with the startup form and a `main.py` that starts it.
@@ -207,7 +211,8 @@ it by clicking the Python indicator at the bottom right; the same click changes 
 - `pydesk-studio-linux-x64.tar.gz`: without installation; extract and run `./pydesk-studio.sh`.
 
 On Linux:
-- Tkinter may need to be installed separately: `sudo apt install python3-tk`.
+- The `.deb` package also installs Tkinter and pip (for the Package manager). With the `.tar.gz`, install them
+  yourself: `sudo apt install python3-tk python3-pip`.
 - **Export executable** needs the `binutils` package: `sudo apt install binutils`. It makes a Linux executable (with
   no extension), which runs only on Linux. It has no icon and no version details, since Linux executables do not
   carry them. To make a Windows `.exe`, export on Windows.
